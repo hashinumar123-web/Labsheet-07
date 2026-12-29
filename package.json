@@ -1,0 +1,14 @@
+{
+  "name": "results-api-mysql",
+  "version": "1.0.0",
+  "description": "ICST HDIT 12103 Lab Sheet 07 - Student Results API with MySQL",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch server.js",
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.14.0"
+  }
+}
